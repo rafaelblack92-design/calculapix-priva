@@ -1,0 +1,1235 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#00A884" id="metaThemeColor" />
+  <title>Política de Privacidade — Calcula PIX</title>
+  <meta name="description" content="Política de Privacidade do aplicativo Calcula PIX para Android. Privacidade por Design com cálculos, QR Codes e chaves Pix armazenados localmente no seu dispositivo." />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 108 108'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='1' x2='1' y2='0'%3E%3Cstop offset='0%25' stop-color='%230B5E6B'/%3E%3Cstop offset='52%25' stop-color='%2300A884'/%3E%3Cstop offset='100%25' stop-color='%2348CF92'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect x='4' y='4' width='100' height='100' rx='24' fill='url(%23g)'/%3E%3Cpath d='M16 26 C16 21 20 18 25 18 H52 V90 H25 C20 90 16 87 16 82 Z' fill='%23FFFFFF'/%3E%3Crect x='22' y='28' width='18' height='18' rx='2.5' fill='none' stroke='%2300A8A8' stroke-width='3.2'/%3E%3Crect x='27' y='33' width='8' height='8' rx='1' fill='%2300A8A8'/%3E%3Crect x='22' y='62' width='18' height='18' rx='2.5' fill='none' stroke='%230B5E6B' stroke-width='3.2'/%3E%3Crect x='27' y='67' width='8' height='8' rx='1' fill='%230B5E6B'/%3E%3Crect x='22' y='51' width='6' height='6' rx='1' fill='%2300979D'/%3E%3Crect x='31' y='51' width='6' height='6' rx='1' fill='%2300A884'/%3E%3Crect x='42' y='32' width='6' height='6' rx='1' fill='%2300A8A8'/%3E%3Crect x='42' y='44' width='6' height='6' rx='1' fill='%2300979D'/%3E%3Crect x='42' y='56' width='6' height='6' rx='1' fill='%230B7A75'/%3E%3Crect x='42' y='68' width='6' height='6' rx='1' fill='%230B5E6B'/%3E%3Crect x='54' y='22' width='38' height='15' rx='4' fill='%23E3EFEA'/%3E%3Crect x='59' y='27' width='28' height='5' rx='1.5' fill='%2316302B'/%3E%3Crect x='54' y='43' width='11' height='11' rx='3' fill='%23AEE4CB'/%3E%3Crect x='68' y='43' width='11' height='11' rx='3' fill='%238BD8B5'/%3E%3Crect x='82' y='43' width='10' height='11' rx='3' fill='%235AC493'/%3E%3Crect x='54' y='58' width='11' height='11' rx='3' fill='%23AEE4CB'/%3E%3Crect x='68' y='58' width='11' height='11' rx='3' fill='%238BD8B5'/%3E%3Crect x='82' y='58' width='10' height='11' rx='3' fill='%235AC493'/%3E%3Crect x='54' y='73' width='11' height='11' rx='3' fill='%23AEE4CB'/%3E%3Crect x='68' y='73' width='11' height='11' rx='3' fill='%238BD8B5'/%3E%3Crect x='82' y='73' width='10' height='11' rx='3' fill='%234CAF50'/%3E%3C/svg%3E" />
+  <style>
+    /* Paleta oficial do Calcula PIX (ui/tema/Color.kt — Material Design 3) */
+    :root {
+      --primary: #00A884;          /* PixGreenLight */
+      --primary-text: #00796B;     /* Alto contraste sobre superfícies claras */
+      --on-primary: #FFFFFF;
+      --primary-container: #D1F5EB;
+      --on-primary-container: #002920;
+
+      --secondary: #4CAF50;        /* PixSecondaryLight */
+      --on-secondary: #FFFFFF;
+      --secondary-container: #DDF3DF;
+      --on-secondary-container: #0A2E0D;
+
+      --tertiary: #00796B;         /* PixTertiaryLight */
+      --on-tertiary: #FFFFFF;
+      --tertiary-container: #C6EAE5;
+      --on-tertiary-container: #00201C;
+
+      --bg: #F4FAF8;
+      --on-bg: #161E1C;
+      --surface: #FFFFFF;
+      --on-surface: #161E1C;
+      --surface-variant: #E6F0EC;
+      --on-surface-variant: #42524E;
+      --outline: #C0D1CB;
+
+      --hero-start: #084D52;
+      --hero-mid: #00796B;
+      --hero-end: #00A884;
+      --shadow-card: 0 2px 10px rgba(0, 121, 107, 0.07), 0 8px 24px rgba(22, 30, 28, 0.05);
+      --radius-card: 18px;
+      --radius-pill: 999px;
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root:not([data-theme="light"]) {
+        --primary: #00CFA1;        /* PixGreenDark */
+        --primary-text: #00CFA1;
+        --on-primary: #00382B;
+        --primary-container: #005141;
+        --on-primary-container: #A6F7E2;
+
+        --secondary: #81C784;      /* PixSecondaryDark */
+        --on-secondary: #04390C;
+        --secondary-container: #1B4D20;
+        --on-secondary-container: #C8E6C9;
+
+        --tertiary: #4DB6AC;       /* PixTertiaryDark */
+        --on-tertiary: #003731;
+        --tertiary-container: #004D45;
+        --on-tertiary-container: #B2DFDB;
+
+        --bg: #0E1513;
+        --on-bg: #E0ECE8;
+        --surface: #151E1B;
+        --on-surface: #E0ECE8;
+        --surface-variant: #1F2B27;
+        --on-surface-variant: #B8C9C3;
+        --outline: #394B45;
+
+        --hero-start: #052D31;
+        --hero-mid: #005147;
+        --hero-end: #00796B;
+        --shadow-card: 0 4px 16px rgba(0, 0, 0, 0.42);
+      }
+    }
+
+    :root[data-theme="dark"] {
+      --primary: #00CFA1;          /* PixGreenDark */
+      --primary-text: #00CFA1;
+      --on-primary: #00382B;
+      --primary-container: #005141;
+      --on-primary-container: #A6F7E2;
+
+      --secondary: #81C784;        /* PixSecondaryDark */
+      --on-secondary: #04390C;
+      --secondary-container: #1B4D20;
+      --on-secondary-container: #C8E6C9;
+
+      --tertiary: #4DB6AC;         /* PixTertiaryDark */
+      --on-tertiary: #003731;
+      --tertiary-container: #004D45;
+      --on-tertiary-container: #B2DFDB;
+
+      --bg: #0E1513;
+      --on-bg: #E0ECE8;
+      --surface: #151E1B;
+      --on-surface: #E0ECE8;
+      --surface-variant: #1F2B27;
+      --on-surface-variant: #B8C9C3;
+      --outline: #394B45;
+
+      --hero-start: #052D31;
+      --hero-mid: #005147;
+      --hero-end: #00796B;
+      --shadow-card: 0 4px 16px rgba(0, 0, 0, 0.42);
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      margin: 0;
+      font-family: "Roboto", -apple-system, BlinkMacSystemFont, "Segoe UI", Oxygen, Ubuntu, Cantarell, "Helvetica Neue", Arial, sans-serif;
+      background-color: var(--bg);
+      color: var(--on-bg);
+      line-height: 1.68;
+      font-size: 16px;
+      -webkit-font-smoothing: antialiased;
+      transition: background-color 0.2s ease, color 0.2s ease;
+    }
+
+    /* Barra superior fixa inspirada na TopAppBar do Calcula PIX */
+    .topbar {
+      position: sticky;
+      top: 0;
+      z-index: 20;
+      background: color-mix(in srgb, var(--surface) 88%, transparent);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      border-bottom: 1px solid color-mix(in srgb, var(--outline) 55%, transparent);
+    }
+
+    .topbar-inner {
+      max-width: 860px;
+      margin: 0 auto;
+      padding: 10px 18px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      text-decoration: none;
+      color: var(--on-surface);
+      font-weight: 700;
+      font-size: 1.05rem;
+      letter-spacing: -0.01em;
+    }
+
+    .brand-logo-sm {
+      width: 36px;
+      height: 36px;
+      border-radius: 10px;
+      overflow: hidden;
+      flex-shrink: 0;
+      box-shadow: 0 2px 8px rgba(0, 121, 107, 0.28);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .brand-sub {
+      display: block;
+      font-size: 0.72rem;
+      font-weight: 500;
+      color: var(--on-surface-variant);
+      line-height: 1.1;
+    }
+
+    .theme-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: var(--surface-variant);
+      color: var(--on-surface);
+      border: 1px solid color-mix(in srgb, var(--outline) 60%, transparent);
+      border-radius: var(--radius-pill);
+      padding: 7px 14px;
+      font-size: 0.84rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: background-color 0.15s ease, transform 0.1s ease, color 0.15s ease;
+    }
+
+    .theme-btn:hover {
+      background: var(--primary-container);
+      color: var(--on-primary-container);
+    }
+
+    .theme-btn:active {
+      transform: scale(0.97);
+    }
+
+    /* Cabeçalho Hero com gradiente verde PIX oficial e logo vetorial do app */
+    .hero {
+      position: relative;
+      background: linear-gradient(135deg, var(--hero-start) 0%, var(--hero-mid) 56%, var(--hero-end) 100%);
+      color: #FFFFFF;
+      padding: 40px 20px 72px;
+      text-align: center;
+      overflow: hidden;
+    }
+
+    .hero::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background:
+        radial-gradient(circle at 16% 22%, rgba(72, 207, 146, 0.24), transparent 44%),
+        radial-gradient(circle at 86% 78%, rgba(166, 247, 226, 0.18), transparent 46%);
+      pointer-events: none;
+    }
+
+    /* Detalhe curvo suave na base do hero */
+    .hero-curve-edge {
+      position: absolute;
+      bottom: -1px;
+      left: 0;
+      right: 0;
+      height: 28px;
+      pointer-events: none;
+    }
+
+    .hero-curve-edge svg {
+      display: block;
+      width: 100%;
+      height: 100%;
+    }
+
+    .hero-inner {
+      position: relative;
+      max-width: 780px;
+      margin: 0 auto;
+    }
+
+    .app-icon-wrap {
+      width: 88px;
+      height: 88px;
+      margin: 0 auto 16px;
+      border-radius: 22px;
+      background: linear-gradient(135deg, #0B5E6B, #00A884);
+      box-shadow: 0 12px 30px rgba(4, 45, 42, 0.45), 0 0 0 4px rgba(255, 255, 255, 0.22);
+      overflow: hidden;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .hero h1 {
+      margin: 0 0 10px;
+      font-size: clamp(1.7rem, 4vw, 2.35rem);
+      font-weight: 800;
+      letter-spacing: -0.02em;
+      line-height: 1.18;
+    }
+
+    .hero p {
+      margin: 0 auto;
+      max-width: 640px;
+      font-size: 1rem;
+      color: rgba(255, 255, 255, 0.93);
+    }
+
+    .trust-pills {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 8px;
+      margin-top: 20px;
+    }
+
+    .pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 6px 13px;
+      border-radius: var(--radius-pill);
+      font-size: 0.82rem;
+      font-weight: 600;
+      background: rgba(255, 255, 255, 0.15);
+      border: 1px solid rgba(255, 255, 255, 0.28);
+      color: #FFFFFF;
+    }
+
+    .meta-bar {
+      margin-top: 16px;
+      font-size: 0.86rem;
+      color: rgba(255, 255, 255, 0.88);
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 6px 10px;
+    }
+
+    .meta-sep {
+      opacity: 0.6;
+    }
+
+    /* Container principal estilo ElevatedCard do Material 3 */
+    .container {
+      max-width: 860px;
+      margin: -28px auto 48px;
+      padding: 0 16px;
+      position: relative;
+      z-index: 2;
+    }
+
+    .stack {
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+
+    .m3-card {
+      background: var(--surface);
+      border: 1px solid color-mix(in srgb, var(--outline) 50%, transparent);
+      border-radius: var(--radius-card);
+      box-shadow: var(--shadow-card);
+      padding: clamp(20px, 3.5vw, 32px);
+    }
+
+    /* Destaque verde secundário (PixSecondary do app) */
+    .summary-card {
+      background: var(--secondary-container);
+      color: var(--on-secondary-container);
+      border: 1px solid color-mix(in srgb, var(--secondary) 35%, transparent);
+      border-radius: var(--radius-card);
+      padding: 20px 22px;
+      display: flex;
+      gap: 14px;
+      align-items: flex-start;
+    }
+
+    .summary-icon {
+      width: 44px;
+      height: 44px;
+      border-radius: 13px;
+      background: var(--secondary);
+      color: var(--on-secondary);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.3rem;
+      flex-shrink: 0;
+    }
+
+    .summary-card strong {
+      display: block;
+      font-size: 1.04rem;
+      margin-bottom: 4px;
+    }
+
+    .summary-card p {
+      margin: 0;
+      font-size: 0.95rem;
+      color: var(--on-secondary-container);
+    }
+
+    /* Índice estilo chips navegáveis */
+    .section-eyebrow {
+      font-size: 0.76rem;
+      font-weight: 700;
+      letter-spacing: 0.09em;
+      text-transform: uppercase;
+      color: var(--primary-text);
+      margin: 0 0 10px 4px;
+    }
+
+    nav.toc-grid {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    nav.toc-grid a {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 7px 13px;
+      border-radius: var(--radius-pill);
+      background: var(--surface-variant);
+      color: var(--on-surface);
+      text-decoration: none;
+      font-size: 0.87rem;
+      font-weight: 500;
+      border: 1px solid transparent;
+      transition: background-color 0.15s ease, color 0.15s ease, border-color 0.15s ease, transform 0.1s ease;
+    }
+
+    nav.toc-grid a:hover {
+      background: var(--primary-container);
+      color: var(--on-primary-container);
+      border-color: color-mix(in srgb, var(--primary) 40%, transparent);
+    }
+
+    nav.toc-grid a:active {
+      transform: scale(0.98);
+    }
+
+    /* Seções da política com ícones tonais Material 3 */
+    .policy-section {
+      scroll-margin-top: 76px;
+    }
+
+    .policy-section + .policy-section {
+      margin-top: 28px;
+      padding-top: 26px;
+      border-top: 1px solid color-mix(in srgb, var(--outline) 45%, transparent);
+    }
+
+    .sec-head {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      margin-bottom: 12px;
+    }
+
+    .sec-badge {
+      width: 38px;
+      height: 38px;
+      border-radius: 12px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.12rem;
+      flex-shrink: 0;
+      background: var(--primary-container);
+      color: var(--on-primary-container);
+    }
+
+    .sec-badge.green {
+      background: var(--secondary-container);
+      color: var(--on-secondary-container);
+    }
+
+    .sec-badge.teal {
+      background: var(--tertiary-container);
+      color: var(--on-tertiary-container);
+    }
+
+    h2 {
+      margin: 0;
+      font-size: 1.2rem;
+      font-weight: 700;
+      color: var(--on-surface);
+      line-height: 1.3;
+    }
+
+    h3 {
+      font-size: 1rem;
+      font-weight: 700;
+      margin: 16px 0 6px;
+      color: var(--primary-text);
+    }
+
+    p {
+      margin: 0 0 11px;
+      color: var(--on-surface);
+    }
+
+    p:last-child {
+      margin-bottom: 0;
+    }
+
+    ul {
+      margin: 6px 0 12px;
+      padding-left: 20px;
+    }
+
+    li {
+      margin-bottom: 7px;
+      color: var(--on-surface);
+    }
+
+    .muted {
+      color: var(--on-surface-variant);
+      font-size: 0.93rem;
+    }
+
+    .info-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+      gap: 12px;
+      margin-top: 12px;
+    }
+
+    .info-tile {
+      background: var(--surface-variant);
+      border-radius: 14px;
+      padding: 14px 16px;
+      border: 1px solid color-mix(in srgb, var(--outline) 45%, transparent);
+    }
+
+    .info-tile .label {
+      display: block;
+      font-size: 0.78rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: var(--primary-text);
+      margin-bottom: 5px;
+    }
+
+    .info-tile .value {
+      font-size: 0.93rem;
+      color: var(--on-surface);
+      line-height: 1.5;
+    }
+
+    .feature-list {
+      list-style: none;
+      padding: 0;
+      margin: 12px 0 0;
+      display: grid;
+      gap: 10px;
+    }
+
+    .feature-list li {
+      margin: 0;
+      padding: 12px 14px;
+      border-radius: 12px;
+      background: var(--surface-variant);
+      border-left: 3px solid var(--primary);
+      font-size: 0.95rem;
+    }
+
+    .feature-list li.accent-green {
+      border-left-color: var(--secondary);
+    }
+
+    .feature-list li.accent-teal {
+      border-left-color: var(--tertiary);
+    }
+
+    .contact-card {
+      background: var(--primary-container);
+      color: var(--on-primary-container);
+      border-radius: 16px;
+      padding: 20px 22px;
+      margin-top: 14px;
+      border: 1px solid color-mix(in srgb, var(--primary) 30%, transparent);
+    }
+
+    .contact-card p {
+      color: var(--on-primary-container);
+      margin-bottom: 7px;
+    }
+
+    .contact-card p:last-child {
+      margin-bottom: 0;
+    }
+
+    a {
+      color: var(--primary-text);
+      text-underline-offset: 3px;
+    }
+
+    .contact-card a {
+      color: var(--on-primary-container);
+      font-weight: 700;
+    }
+
+    .btn-email,
+    .contact-card a.btn-email {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background-color: var(--primary);
+      color: var(--on-primary);
+      padding: 12px 20px;
+      border-radius: 12px;
+      font-weight: 700;
+      font-size: 0.95rem;
+      margin-top: 10px;
+      text-decoration: none;
+      box-shadow: 0 3px 10px color-mix(in srgb, var(--primary) 32%, transparent);
+      transition: transform 0.15s ease, filter 0.15s ease, box-shadow 0.15s ease;
+    }
+
+    .btn-email:hover,
+    .contact-card a.btn-email:hover {
+      filter: brightness(0.92);
+      transform: translateY(-1px);
+      text-decoration: none;
+      box-shadow: 0 5px 14px color-mix(in srgb, var(--primary) 40%, transparent);
+    }
+
+    .btn-email:active,
+    .contact-card a.btn-email:active {
+      transform: translateY(0);
+    }
+
+    .contact-hint {
+      margin-top: 10px;
+      font-size: 0.86rem;
+      opacity: 0.86;
+      line-height: 1.5;
+    }
+
+    code {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      font-size: 0.84em;
+      background: color-mix(in srgb, var(--primary-container) 55%, var(--surface-variant));
+      color: var(--on-surface);
+      padding: 2px 6px;
+      border-radius: 6px;
+      word-break: break-word;
+    }
+
+    footer {
+      text-align: center;
+      color: var(--on-surface-variant);
+      font-size: 0.86rem;
+      padding: 8px 16px 56px;
+    }
+
+    /* Botão flutuante Voltar ao Topo (FAB estilo Material 3) */
+    .back-to-top {
+      position: fixed;
+      right: 20px;
+      bottom: 24px;
+      z-index: 30;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 11px 16px;
+      border-radius: var(--radius-pill);
+      border: 1px solid color-mix(in srgb, var(--primary) 30%, transparent);
+      background: var(--primary);
+      color: var(--on-primary);
+      font-size: 0.86rem;
+      font-weight: 700;
+      cursor: pointer;
+      box-shadow: 0 6px 18px color-mix(in srgb, var(--primary) 36%, rgba(0, 0, 0, 0.22));
+      opacity: 0;
+      visibility: hidden;
+      transform: translateY(14px) scale(0.95);
+      transition: opacity 0.22s ease, transform 0.22s ease, visibility 0.22s ease, filter 0.15s ease;
+    }
+
+    .back-to-top.visible {
+      opacity: 1;
+      visibility: visible;
+      transform: translateY(0) scale(1);
+    }
+
+    .back-to-top:hover {
+      filter: brightness(0.93);
+      transform: translateY(-2px) scale(1.02);
+    }
+
+    .back-to-top:active {
+      transform: translateY(0) scale(0.97);
+    }
+
+    .back-to-top:focus-visible,
+    .theme-btn:focus-visible,
+    nav.toc-grid a:focus-visible,
+    .btn-email:focus-visible {
+      outline: 3px solid var(--primary);
+      outline-offset: 2px;
+    }
+
+    @media (max-width: 560px) {
+      .summary-card {
+        flex-direction: column;
+      }
+      .topbar-inner {
+        padding: 10px 14px;
+      }
+      .back-to-top {
+        right: 14px;
+        bottom: 18px;
+        padding: 12px;
+      }
+      .back-to-top .btt-label {
+        display: none;
+      }
+    }
+
+    @media print {
+      .topbar, .hero-curve-edge, .toc-card, .back-to-top {
+        display: none !important;
+      }
+      .hero {
+        background: none;
+        color: #000000;
+        padding: 12px 0;
+      }
+      .hero p, .meta-bar, .pill {
+        color: #333333;
+        border-color: #CCCCCC;
+      }
+      .container {
+        margin-top: 0;
+      }
+      .m3-card {
+        box-shadow: none;
+        border: 1px solid #DDDDDD;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="#topo">
+        <span class="brand-logo-sm" aria-hidden="true">
+          <!-- Logo vetorial oficial do Calcula PIX (versão compacta) -->
+          <svg viewBox="0 0 108 108" width="36" height="36" xmlns="http://www.w3.org/2000/svg">
+            <defs>
+              <linearGradient id="cp-bg-sm" x1="0" y1="1" x2="1" y2="0">
+                <stop offset="0%" stop-color="#0B5E6B"/>
+                <stop offset="50%" stop-color="#009E7E"/>
+                <stop offset="100%" stop-color="#48CF92"/>
+              </linearGradient>
+              <linearGradient id="cp-qr-fade-sm" x1="0" y1="0" x2="1" y2="0">
+                <stop offset="0%" stop-color="#FFFFFF" stop-opacity="1"/>
+                <stop offset="76%" stop-color="#FFFFFF" stop-opacity="1"/>
+                <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+              </linearGradient>
+            </defs>
+            <rect width="108" height="108" fill="url(#cp-bg-sm)"/>
+            <path d="M12 22 C12 16 17 12 23 12 H58 V96 H23 C17 96 12 92 12 86 Z" fill="url(#cp-qr-fade-sm)"/>
+            <!-- Finder superior esquerdo -->
+            <rect x="18" y="26" width="18" height="18" rx="2.5" fill="none" stroke="#00A8A8" stroke-width="3.2"/>
+            <rect x="23" y="31" width="8" height="8" rx="1" fill="#00A8A8"/>
+            <!-- Finder inferior esquerdo -->
+            <rect x="18" y="64" width="18" height="18" rx="2.5" fill="none" stroke="#0B5E6B" stroke-width="3.2"/>
+            <rect x="23" y="69" width="8" height="8" rx="1" fill="#0B5E6B"/>
+            <!-- Módulos do QR Code -->
+            <rect x="18" y="49" width="6" height="6" rx="1" fill="#00979D"/>
+            <rect x="27" y="53" width="6" height="6" rx="1" fill="#00A884"/>
+            <rect x="40" y="28" width="6" height="6" rx="1" fill="#00A8A8"/>
+            <rect x="40" y="38" width="6" height="6" rx="1" fill="#00979D"/>
+            <rect x="40" y="49" width="6" height="6" rx="1" fill="#00897B"/>
+            <rect x="40" y="60" width="6" height="6" rx="1" fill="#0B7A75"/>
+            <rect x="40" y="72" width="6" height="6" rx="1" fill="#0B5E6B"/>
+            <rect x="48" y="34" width="5" height="5" rx="1" fill="#00A884" opacity="0.65"/>
+            <rect x="48" y="54" width="5" height="5" rx="1" fill="#00796B" opacity="0.6"/>
+            <!-- Visor LCD -->
+            <rect x="52" y="19" width="44" height="16" rx="4.5" fill="#DCEAE5"/>
+            <rect x="57" y="24" width="34" height="6" rx="1.5" fill="#142C27"/>
+            <!-- Teclas da calculadora -->
+            <rect x="52" y="41" width="12" height="12" rx="3.5" fill="#B5E8D1"/>
+            <rect x="68" y="41" width="12" height="12" rx="3.5" fill="#8CDAB6"/>
+            <rect x="84" y="41" width="12" height="12" rx="3.5" fill="#5AC493"/>
+            <rect x="52" y="57" width="12" height="12" rx="3.5" fill="#B5E8D1"/>
+            <rect x="68" y="57" width="12" height="12" rx="3.5" fill="#8CDAB6"/>
+            <rect x="84" y="57" width="12" height="12" rx="3.5" fill="#5AC493"/>
+            <rect x="52" y="73" width="12" height="12" rx="3.5" fill="#B5E8D1"/>
+            <rect x="68" y="73" width="12" height="12" rx="3.5" fill="#8CDAB6"/>
+            <rect x="84" y="73" width="12" height="12" rx="3.5" fill="#4CAF50"/>
+          </svg>
+        </span>
+        <span>
+          Calcula PIX
+          <span class="brand-sub">Política de Privacidade</span>
+        </span>
+      </a>
+      <button type="button" class="theme-btn" id="themeToggle" aria-label="Alternar tema claro ou escuro">
+        <span id="themeIcon" aria-hidden="true">🌙</span>
+        <span id="themeLabel">Tema</span>
+      </button>
+    </div>
+  </div>
+
+  <header class="hero" id="topo">
+    <div class="hero-inner">
+      <div class="app-icon-wrap" aria-hidden="true">
+        <!-- Logo vetorial oficial do Calcula PIX inspirada em ic_launcher_foreground -->
+        <svg viewBox="0 0 108 108" width="88" height="88" xmlns="http://www.w3.org/2000/svg">
+          <defs>
+            <linearGradient id="cp-bg" x1="0.05" y1="0.95" x2="0.95" y2="0.05">
+              <stop offset="0%" stop-color="#0A5968"/>
+              <stop offset="48%" stop-color="#009E81"/>
+              <stop offset="100%" stop-color="#52D69A"/>
+            </linearGradient>
+            <linearGradient id="cp-gloss" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.34"/>
+              <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+            </linearGradient>
+            <linearGradient id="cp-panel" x1="0" y1="0" x2="1" y2="0">
+              <stop offset="0%" stop-color="#FFFFFF" stop-opacity="1"/>
+              <stop offset="72%" stop-color="#FFFFFF" stop-opacity="0.98"/>
+              <stop offset="92%" stop-color="#FFFFFF" stop-opacity="0.55"/>
+              <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+            </linearGradient>
+            <linearGradient id="cp-key-l" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0%" stop-color="#C8F0DF"/>
+              <stop offset="100%" stop-color="#9BD9BE"/>
+            </linearGradient>
+            <linearGradient id="cp-key-m" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0%" stop-color="#A6E3C6"/>
+              <stop offset="100%" stop-color="#6FC99E"/>
+            </linearGradient>
+            <linearGradient id="cp-key-r" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0%" stop-color="#76D2A3"/>
+              <stop offset="100%" stop-color="#43B57E"/>
+            </linearGradient>
+          </defs>
+
+          <!-- Fundo degradê da calculadora -->
+          <rect width="108" height="108" fill="url(#cp-bg)"/>
+          <!-- Brilho superior sutil -->
+          <path d="M0 0 H108 V26 C82 18 26 18 0 26 Z" fill="url(#cp-gloss)"/>
+
+          <!-- Painel branco do QR Code à esquerda com transição suave -->
+          <path d="M8 28 C8 20 14 14 22 14 H56 V96 H22 C14 96 8 90 8 82 Z" fill="url(#cp-panel)"/>
+
+          <!-- QR Code (lado esquerdo) -->
+          <!-- Finder superior esquerdo -->
+          <rect x="14" y="28" width="16" height="16" rx="2" fill="none" stroke="#00A6A6" stroke-width="2.6"/>
+          <rect x="18.5" y="32.5" width="7" height="7" rx="0.8" fill="#00A6A6"/>
+          <!-- Finder inferior esquerdo -->
+          <rect x="14" y="68" width="16" height="16" rx="2" fill="none" stroke="#0B5E6B" stroke-width="2.6"/>
+          <rect x="18.5" y="72.5" width="7" height="7" rx="0.8" fill="#0B5E6B"/>
+
+          <!-- Módulos do QR Code se mesclando à calculadora -->
+          <g fill="#00A0A4">
+            <rect x="34" y="28" width="4.2" height="4.2" rx="0.7"/>
+            <rect x="40" y="28" width="4.2" height="4.2" rx="0.7"/>
+            <rect x="34" y="34" width="4.2" height="4.2" rx="0.7"/>
+            <rect x="40" y="39" width="4.2" height="4.2" rx="0.7"/>
+            <rect x="14" y="48" width="4.2" height="4.2" rx="0.7"/>
+            <rect x="20" y="48" width="4.2" height="4.2" rx="0.7"/>
+            <rect x="26" y="52" width="4.2" height="4.2" rx="0.7"/>
+            <rect x="14" y="54" width="4.2" height="4.2" rx="0.7"/>
+            <rect x="20" y="59" width="4.2" height="4.2" rx="0.7"/>
+            <rect x="33" y="45" width="4.2" height="4.2" rx="0.7"/>
+            <rect x="39" y="50" width="4.2" height="4.2" rx="0.7"/>
+          </g>
+          <g fill="#0B7A75">
+            <rect x="27" y="59" width="4.2" height="4.2" rx="0.7"/>
+            <rect x="33" y="56" width="4.2" height="4.2" rx="0.7"/>
+            <rect x="34" y="64" width="4.2" height="4.2" rx="0.7"/>
+            <rect x="40" y="61" width="4.2" height="4.2" rx="0.7"/>
+            <rect x="34" y="71" width="4.2" height="4.2" rx="0.7"/>
+            <rect x="40" y="73" width="4.2" height="4.2" rx="0.7"/>
+            <rect x="34" y="79" width="4.2" height="4.2" rx="0.7"/>
+          </g>
+          <!-- Pixels de transição sobre a área da calculadora -->
+          <g fill="#00897B" opacity="0.52">
+            <rect x="46" y="18" width="3.8" height="3.8" rx="0.6"/>
+            <rect x="51" y="23" width="3.8" height="3.8" rx="0.6"/>
+            <rect x="46" y="34" width="3.8" height="3.8" rx="0.6"/>
+            <rect x="51" y="44" width="3.8" height="3.8" rx="0.6"/>
+            <rect x="46" y="55" width="3.8" height="3.8" rx="0.6"/>
+            <rect x="51" y="66" width="3.8" height="3.8" rx="0.6"/>
+            <rect x="46" y="77" width="3.8" height="3.8" rx="0.6"/>
+          </g>
+
+          <!-- Visor LCD da calculadora -->
+          <rect x="46" y="18" width="52" height="17" rx="4.5" fill="#DAE9E4" stroke="#0B5E6B" stroke-opacity="0.22" stroke-width="1"/>
+          <!-- Dígitos estilizados no visor (1938750 simplificado em geometria limpa) -->
+          <g fill="#122420" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-weight="800" font-size="11.5" letter-spacing="0.4">
+            <text x="94" y="30.5" text-anchor="end">193875</text>
+          </g>
+
+          <!-- Teclado 3x4 da calculadora -->
+          <!-- Linha 1: 8, 9, C -->
+          <rect x="47" y="40" width="14" height="11.5" rx="3.5" fill="url(#cp-key-l)" stroke="#0B5E6B" stroke-opacity="0.2" stroke-width="0.8"/>
+          <rect x="65" y="40" width="14" height="11.5" rx="3.5" fill="url(#cp-key-m)" stroke="#0B5E6B" stroke-opacity="0.2" stroke-width="0.8"/>
+          <rect x="83" y="40" width="14" height="11.5" rx="3.5" fill="url(#cp-key-r)" stroke="#0B5E6B" stroke-opacity="0.25" stroke-width="0.8"/>
+
+          <!-- Linha 2: 5, 6, × -->
+          <rect x="47" y="54.5" width="14" height="11.5" rx="3.5" fill="url(#cp-key-l)" stroke="#0B5E6B" stroke-opacity="0.2" stroke-width="0.8"/>
+          <rect x="65" y="54.5" width="14" height="11.5" rx="3.5" fill="url(#cp-key-m)" stroke="#0B5E6B" stroke-opacity="0.2" stroke-width="0.8"/>
+          <rect x="83" y="54.5" width="14" height="11.5" rx="3.5" fill="url(#cp-key-r)" stroke="#0B5E6B" stroke-opacity="0.25" stroke-width="0.8"/>
+
+          <!-- Linha 3: 2, 3, − -->
+          <rect x="47" y="69" width="14" height="11.5" rx="3.5" fill="url(#cp-key-l)" stroke="#0B5E6B" stroke-opacity="0.2" stroke-width="0.8"/>
+          <rect x="65" y="69" width="14" height="11.5" rx="3.5" fill="url(#cp-key-m)" stroke="#0B5E6B" stroke-opacity="0.2" stroke-width="0.8"/>
+          <rect x="83" y="69" width="14" height="11.5" rx="3.5" fill="url(#cp-key-r)" stroke="#0B5E6B" stroke-opacity="0.25" stroke-width="0.8"/>
+
+          <!-- Linha 4: ,, ÷, = -->
+          <rect x="47" y="83.5" width="14" height="11.5" rx="3.5" fill="url(#cp-key-l)" stroke="#0B5E6B" stroke-opacity="0.2" stroke-width="0.8"/>
+          <rect x="65" y="83.5" width="14" height="11.5" rx="3.5" fill="url(#cp-key-m)" stroke="#0B5E6B" stroke-opacity="0.2" stroke-width="0.8"/>
+          <rect x="83" y="83.5" width="14" height="11.5" rx="3.5" fill="url(#cp-key-r)" stroke="#0B5E6B" stroke-opacity="0.25" stroke-width="0.8"/>
+
+          <!-- Símbolos das teclas -->
+          <g fill="#0A3D3F" font-family="Roboto, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-weight="800" font-size="8.6" text-anchor="middle">
+            <text x="54" y="48.8">8</text>
+            <text x="72" y="48.8">9</text>
+            <text x="90" y="48.8">C</text>
+
+            <text x="54" y="63.3">5</text>
+            <text x="72" y="63.3">6</text>
+            <text x="90" y="63.5">×</text>
+
+            <text x="54" y="77.8">2</text>
+            <text x="72" y="77.8">3</text>
+            <text x="90" y="78">−</text>
+
+            <text x="54" y="92">,</text>
+            <text x="72" y="92.3">÷</text>
+            <text x="90" y="92.3">=</text>
+          </g>
+        </svg>
+      </div>
+      <h1>Política de Privacidade</h1>
+      <p>
+        Transparência total sobre como o aplicativo <strong>Calcula PIX</strong> protege suas chaves Pix,
+        seus cálculos e seus QR Codes sob o princípio de <em>Privacidade por Design</em>.
+      </p>
+      <div class="trust-pills">
+        <span class="pill">📴 Cálculos e Chaves 100% Offline</span>
+        <span class="pill">🔐 Armazenamento Local Criptografado</span>
+        <span class="pill">🛡️ Privacidade por Design</span>
+      </div>
+      <div class="meta-bar">
+        <span>Desenvolvedor: <strong>Rafael Sales Lins</strong></span>
+        <span class="meta-sep" aria-hidden="true">&bull;</span>
+        <span>Versão: <strong>3.1</strong></span>
+        <span class="meta-sep" aria-hidden="true">&bull;</span>
+        <span>Criado em <strong>Junho de 2026</strong></span>
+        <span class="meta-sep" aria-hidden="true">&bull;</span>
+        <span>Atualizado em <strong>Novembro de 2026</strong></span>
+      </div>
+    </div>
+    <div class="hero-curve-edge" aria-hidden="true">
+      <svg viewBox="0 0 1440 40" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M0,18 C360,42 1080,42 1440,18 L1440,40 L0,40 Z" fill="var(--bg)"/>
+      </svg>
+    </div>
+  </header>
+
+  <main class="container">
+    <div class="stack">
+      <div class="summary-card">
+        <div class="summary-icon" aria-hidden="true">🛡️</div>
+        <div>
+          <strong>Resumo de Privacidade: suas chaves Pix ficam exclusivamente com você</strong>
+          <p>
+            O <strong>Calcula PIX</strong> é um utilitário que opera de forma <strong>offline</strong> para todas as
+            funções financeiras, cálculos e chaves Pix. Não coletamos, não vendemos e não armazenamos nenhuma chave
+            bancária, CPF, telefone ou histórico de cálculos em servidores externos.
+          </p>
+        </div>
+      </div>
+
+      <section class="m3-card toc-card" aria-label="Navegação rápida">
+        <p class="section-eyebrow">Navegação rápida</p>
+        <nav class="toc-grid">
+          <a href="#dados-locais">1. Dados locais</a>
+          <a href="#compras-pro">2. Compras e PRO</a>
+          <a href="#janela-flutuante">3. Janela flutuante</a>
+          <a href="#permissoes">4. Permissões</a>
+          <a href="#terceiros">5. Terceiros e diagnóstico</a>
+          <a href="#lgpd">6. Exclusão e LGPD</a>
+          <a href="#menores">7. Menores de idade</a>
+          <a href="#alteracoes">8. Alterações</a>
+          <a href="#contato">9. Contato e suporte</a>
+        </nav>
+      </section>
+
+      <article class="m3-card">
+        <p class="muted" style="margin-bottom: 22px;">
+          Esta Política de Privacidade descreve de forma clara, transparente e acessível como o aplicativo
+          <strong>Calcula PIX</strong> lida com as suas informações. A sua privacidade e a segurança dos seus dados
+          financeiros são a nossa prioridade absoluta, operando com foco em processamento e armazenamento estritamente
+          locais no seu próprio dispositivo.
+        </p>
+
+        <section id="dados-locais" class="policy-section">
+          <div class="sec-head">
+            <div class="sec-badge" aria-hidden="true">🧮</div>
+            <h2>1. Processamento e Armazenamento Local de Dados</h2>
+          </div>
+          <p>
+            O aplicativo <strong>Calcula PIX</strong> manipula informações para a sua conveniência operacional na geração de cobranças:
+          </p>
+          <ul class="feature-list">
+            <li><strong>Chaves Pix Cadastradas:</strong> As chaves Pix inseridas (como CPF, CNPJ, e-mail, telefone ou chave aleatória) e o nome do titular/banco são armazenados localmente na memória protegida do seu dispositivo (utilizando preferências seguras e criptografia do sistema Android).</li>
+            <li class="accent-green"><strong>Cálculos e QR Codes:</strong> Todos os cálculos matemáticos na calculadora e a geração dos códigos "Pix Copia e Cola" ou imagens de QR Code (padrão EMVCo / Banco Central do Brasil) são computados 100% offline no processador do seu celular.</li>
+            <li class="accent-teal"><strong>Ausência de Sincronização em Nuvem de Chaves:</strong> Suas chaves Pix nunca são transmitidas para bancos de dados de terceiros ou servidores próprios.</li>
+            <li><strong>Backups Manuais:</strong> Caso utilize a função de exportação/importação de chaves Pix, o arquivo de backup (formato <code>.json</code>) é gerado exclusivamente sob o seu comando e armazenado na pasta de sua escolha no dispositivo.</li>
+          </ul>
+        </section>
+
+        <section id="compras-pro" class="policy-section">
+          <div class="sec-head">
+            <div class="sec-badge green" aria-hidden="true">⭐</div>
+            <h2>2. Compras no Aplicativo e Licença PRO (Google Play Billing)</h2>
+          </div>
+          <p>
+            O <strong>Calcula PIX</strong> oferece recursos avançados opcionais (como a Janela Flutuante personalizável e experiência sem anúncios) por meio da versão <strong>Calcula PIX PRO</strong>:
+          </p>
+          <ul>
+            <li><strong>Processamento de Pagamento:</strong> As transações financeiras são intermediadas e processadas integralmente pelo sistema de pagamentos seguro do <strong>Google Play</strong>. O desenvolvedor não tem acesso aos seus dados de cartão de crédito, contas bancárias ou credenciais de pagamento.</li>
+            <li><strong>Validação Segura da Licença:</strong> Ao realizar uma compra, o aplicativo pode enviar o token criptográfico fornecido pelo Google para uma função de validação em nuvem (<code>Firebase Cloud Functions</code>) unicamente para verificar a autenticidade da licença junto à Google Play Developer API e desbloquear os recursos no seu aparelho. Nenhum dado pessoal é vinculado ou retido nessa consulta.</li>
+          </ul>
+        </section>
+
+        <section id="janela-flutuante" class="policy-section">
+          <div class="sec-head">
+            <div class="sec-badge teal" aria-hidden="true">🪟</div>
+            <h2>3. Janela Flutuante e Botão de Acesso Rápido (Quick Settings Tile)</h2>
+          </div>
+          <p>
+            O aplicativo disponibiliza uma ferramenta de Janela Flutuante para cálculo ágil sobre outros aplicativos (como maquininhas e navegadores):
+          </p>
+          <ul>
+            <li><strong>Botão nas Configurações Rápidas (Barra de Status):</strong> O app inclui um atalho no painel superior do Android (ao lado dos ícones de Wi-Fi e Lanterna) para ligar e desligar a calculadora flutuante com um toque.</li>
+            <li><strong>Privacidade na Sobreposição:</strong> A janela flutuante apenas desenha uma interface visual sobre a tela. O Calcula PIX <strong>NÃO</strong> grava a sua tela, não faz capturas de tela e não monitora o conteúdo de outros aplicativos abertos.</li>
+          </ul>
+        </section>
+
+        <section id="permissoes" class="policy-section">
+          <div class="sec-head">
+            <div class="sec-badge" aria-hidden="true">⚙️</div>
+            <h2>4. Permissões Solicitadas pelo Aplicativo</h2>
+          </div>
+          <p>
+            Para fornecer suas funcionalidades com segurança e estabilidade, o Calcula PIX solicita apenas as permissões estritamente necessárias do sistema Android:
+          </p>
+          <div class="info-grid">
+            <div class="info-tile">
+              <span class="label">Sobrepor Outros Apps</span>
+              <span class="value">
+                <code>SYSTEM_ALERT_WINDOW</code><br />
+                Utilizada exclusivamente para exibir a janela flutuante da calculadora quando acionada pelo usuário.
+              </span>
+            </div>
+            <div class="info-tile">
+              <span class="label">Serviço em Segundo Plano</span>
+              <span class="value">
+                <code>FOREGROUND_SERVICE</code> e <code>SPECIAL_USE</code><br />
+                Permite que o serviço da janela flutuante permaneça ativo enquanto você utiliza outros apps.
+              </span>
+            </div>
+            <div class="info-tile">
+              <span class="label">Acesso Rápido na Barra</span>
+              <span class="value">
+                <code>BIND_QUICK_SETTINGS_TILE</code><br />
+                Permite adicionar o botão de ligar/desligar do Calcula PIX na barra de status superior do Android.
+              </span>
+            </div>
+            <div class="info-tile">
+              <span class="label">Notificações (Android 13+)</span>
+              <span class="value">
+                <code>POST_NOTIFICATIONS</code><br />
+                Exibe uma notificação persistente simples informando que a janela flutuante está ativa, permitindo encerrá-la rapidamente.
+              </span>
+            </div>
+            <div class="info-tile">
+              <span class="label">Biometria e Segurança</span>
+              <span class="value">
+                <code>USE_BIOMETRIC</code><br />
+                Permite proteger o acesso às suas chaves com a digital/biometria nativa do aparelho. Os dados biométricos nunca saem do hardware de segurança do celular.
+              </span>
+            </div>
+            <div class="info-tile">
+              <span class="label">Internet e Rede</span>
+              <span class="value">
+                <code>INTERNET</code> e <code>ACCESS_NETWORK_STATE</code><br />
+                Necessárias para validação da licença de compra no Google Play, exibição de anúncios (na versão gratuita) e envio de diagnósticos técnicos anônimos.
+              </span>
+            </div>
+          </div>
+        </section>
+
+        <section id="terceiros" class="policy-section">
+          <div class="sec-head">
+            <div class="sec-badge teal" aria-hidden="true">🌐</div>
+            <h2>5. Serviços de Terceiros e Diagnóstico Técnico</h2>
+          </div>
+          <p>
+            O aplicativo utiliza serviços de parceiros de tecnologia consolidados para garantir qualidade, estabilidade e manutenção:
+          </p>
+          <ul class="feature-list">
+            <li class="accent-teal">
+              <strong>Google AdMob:</strong> Na versão gratuita, exibe anúncios publicitários. O AdMob pode coletar identificadores anônimos de publicidade (<code>AD_ID</code>) e dados de dispositivo para veiculação de anúncios. Usuários da versão <strong>PRO</strong> possuem experiência totalmente livre de anúncios.
+            </li>
+            <li class="accent-green">
+              <strong>Firebase Analytics e Firebase Crashlytics (Google LLC):</strong> Coletam métricas estatísticas anônimas de uso e relatórios técnicos em caso de travamentos ou falhas inesperadas do app (como modelo do aparelho, versão do Android e tipo de erro). Esses dados não identificam o usuário e são utilizados exclusivamente para corrigir problemas de estabilidade e aprimorar o desempenho.
+            </li>
+          </ul>
+          <p class="muted" style="margin-top: 12px;">
+            Esses serviços seguem a
+            <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Política de Privacidade do Google</a>.
+          </p>
+        </section>
+
+        <section id="lgpd" class="policy-section">
+          <div class="sec-head">
+            <div class="sec-badge green" aria-hidden="true">🗑️</div>
+            <h2>6. Controle, Exclusão de Dados e LGPD</h2>
+          </div>
+          <p>
+            Em conformidade com a <strong>Lei Geral de Proteção de Dados Pessoais (LGPD — Lei nº 13.709/2018)</strong>:
+          </p>
+          <ul>
+            <li>Você possui controle total sobre suas informações a qualquer momento;</li>
+            <li>Para excluir todas as chaves Pix e configurações cadastradas, basta limpar os dados em <em>Configurações do Android &gt; Aplicativos &gt; Calcula PIX &gt; Armazenamento &gt; Limpar dados</em> ou desinstalar o aplicativo;</li>
+            <li>Como os dados financeiros e chaves são estritamente locais, eles são eliminados imediata e permanentemente do seu dispositivo.</li>
+          </ul>
+          <p class="muted">
+            Arquivos de backup manual (<code>.json</code>) exportados por você para pastas externas ou nuvem pessoal permanecem sob sua guarda e podem ser excluídos diretamente nesses locais.
+          </p>
+        </section>
+
+        <section id="menores" class="policy-section">
+          <div class="sec-head">
+            <div class="sec-badge teal" aria-hidden="true">👨‍👩‍👧</div>
+            <h2>7. Classificação Indicativa e Uso por Menores</h2>
+          </div>
+          <p>
+            O aplicativo <strong>Calcula PIX</strong> é adequado para o público em geral e tem seu uso permitido para indivíduos <strong>maiores de 13 (treze) anos</strong>. Nós não coletamos intencionalmente informações pessoais de crianças menores de 13 anos.
+          </p>
+          <p>
+            Recomendamos que adolescentes com idade entre 13 e 18 anos utilizem o aplicativo com a ciência e supervisão de seus pais ou responsáveis legais, especialmente no que tange à interação com os anúncios exibidos por redes de publicidade terceirizadas na versão gratuita.
+          </p>
+        </section>
+
+        <section id="alteracoes" class="policy-section">
+          <div class="sec-head">
+            <div class="sec-badge" aria-hidden="true">📝</div>
+            <h2>8. Alterações nesta Política</h2>
+          </div>
+          <p>
+            Podemos atualizar nossa Política de Privacidade periodicamente para refletir melhorias no aplicativo ou conformidade com novas normas legais. Recomendamos a revisão periódica desta página. A versão mais recente estará sempre disponível aqui com a data de atualização indicada no topo, entrando em vigor imediatamente após sua publicação.
+          </p>
+        </section>
+
+        <section id="contato" class="policy-section">
+          <div class="sec-head">
+            <div class="sec-badge green" aria-hidden="true">✉️</div>
+            <h2>9. Contato e Suporte Oficial</h2>
+          </div>
+          <p>
+            Se você tiver quaisquer dúvidas, sugestões ou solicitações relacionadas a esta Política de Privacidade, à LGPD ou ao funcionamento do <strong>Calcula PIX</strong>, entre em contato com o nosso suporte oficial:
+          </p>
+          <div class="contact-card">
+            <p><strong>Aplicativo:</strong> Calcula PIX (Versão 3.1)</p>
+            <p><strong>Desenvolvedor:</strong> Rafael Sales Lins</p>
+            <div>
+              <a class="btn-email" href="mailto:suportelinsrafa@gmail.com?subject=Suporte%20do%20Calcula%20PIX&amp;body=---%20Informa%C3%A7%C3%B5es%20do%20Aplicativo%20---%0AAplicativo%3A%20Calcula%20PIX%0AVers%C3%A3o%3A%203.1%0A---------------------------------%0A%0AOl%C3%A1%2C%20equipe%20de%20suporte!%0A%0A%5BDigite%20aqui%20a%20sua%20mensagem%20ou%20d%C3%BAvida%5D">
+                ✉️ suportelinsrafa@gmail.com
+              </a>
+            </div>
+            <p class="contact-hint">
+              Ao clicar no botão acima, o seu aplicativo de e-mail abrirá automaticamente com o assunto "Suporte do Calcula PIX" e os dados técnicos prontos para você escrever a sua mensagem.
+            </p>
+          </div>
+        </section>
+      </article>
+    </div>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Calcula PIX — Desenvolvido por Rafael Sales Lins. Todos os direitos reservados.</p>
+  </footer>
+
+  <button type="button" class="back-to-top" id="backToTop" aria-label="Voltar ao topo da página" title="Voltar ao topo">
+    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <path d="M18 15l-6-6-6 6"/>
+    </svg>
+    <span class="btt-label">Topo</span>
+  </button>
+
+  <script>
+    (function () {
+      const root = document.documentElement;
+      const btn = document.getElementById("themeToggle");
+      const icon = document.getElementById("themeIcon");
+      const label = document.getElementById("themeLabel");
+      const metaTheme = document.getElementById("metaThemeColor");
+      const backToTop = document.getElementById("backToTop");
+      const media = window.matchMedia("(prefers-color-scheme: dark)");
+
+      try {
+        const saved = localStorage.getItem("calculapix-theme");
+        if (saved === "dark" || saved === "light") {
+          root.setAttribute("data-theme", saved);
+        }
+      } catch (e) {}
+
+      function isDarkNow() {
+        const manual = root.getAttribute("data-theme");
+        if (manual === "dark") return true;
+        if (manual === "light") return false;
+        return media.matches;
+      }
+
+      function syncThemeUI() {
+        const dark = isDarkNow();
+        icon.textContent = dark ? "☀️" : "🌙";
+        label.textContent = dark ? "Claro" : "Escuro";
+        if (metaTheme) {
+          metaTheme.setAttribute("content", dark ? "#005147" : "#00A884");
+        }
+      }
+
+      btn.addEventListener("click", function () {
+        const next = isDarkNow() ? "light" : "dark";
+        root.setAttribute("data-theme", next);
+        try {
+          localStorage.setItem("calculapix-theme", next);
+        } catch (e) {}
+        syncThemeUI();
+      });
+
+      media.addEventListener("change", syncThemeUI);
+      syncThemeUI();
+
+      /* Controle do botão Voltar ao Topo */
+      function syncBackToTop() {
+        if (window.scrollY > 280) {
+          backToTop.classList.add("visible");
+        } else {
+          backToTop.classList.remove("visible");
+        }
+      }
+
+      backToTop.addEventListener("click", function () {
+        window.scrollTo({ top: 0, behavior: "smooth" });
+      });
+
+      window.addEventListener("scroll", syncBackToTop, { passive: true });
+      syncBackToTop();
+    })();
+  </script>
+</body>
+</html>
